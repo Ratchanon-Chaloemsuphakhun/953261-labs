@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | Ratchanon Chaloemsuphakhun |
+| **Nickname** | I-din |
+| **Student ID** | 692115036 |
 | **Section** | 701 |
 
 ## How to run
@@ -28,6 +28,11 @@ _Add a screenshot of your page with the weather line: save it as `screenshot.png
 
 _Write 2–3 sentences in your own words: why does `fetch` need `await` twice? What does your page show while it waits, and when it fails?_
 
+I use await twice because fetch first waits for the server’s response, then response.json() separately waits for the response body to be read and parsed. While the menu loads, my page shows “Loading menu…”; if the request fails, it displays an error message instead
+
 ## AI-use statement
 
 _Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+
+Yes, I use AI to explain the code and debuging the code on js files.
+
