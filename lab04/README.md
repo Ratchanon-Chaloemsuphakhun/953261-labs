@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | _Ratchanon Chaloemsuphakhun_ |
+| **Nickname** | _I-din_ |
+| **Student ID** | _692115036_ |
 | **Section** | 701 |
 
 ## How to run
@@ -33,7 +33,12 @@ _Order two items on your page and take a screenshot: save it as `screenshot.png`
 ## What I learned today
 
 _Write 2–3 sentences in your own words: what is the difference between 400 and 404? Why are your orders gone after a restart?_
+400 Bad Request means the server understood the request, but the submitted data is wrong
+404 Not Found means the requested doesn’t exist
+
 
 ## AI-use statement
 
 _Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+
+I use AI for explaining and debugging app.js
