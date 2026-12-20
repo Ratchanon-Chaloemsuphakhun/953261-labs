@@ -83,10 +83,24 @@ app.post("/api/orders",(req,res)=>{
 });
 // Task 6 — GET /api/orders → all orders (an empty array at the start)
 // TODO Task 6
-
+app.get("/api/orders",(req,res)=>{
+  res.json(orders);
+});
 // Task 8 (Part D, solo) — DELETE /api/orders/1 → 204, no body · unknown id → 404 { error: "..." }
 // TODO Task 8
+app.delete("/api/orders/:id",(req,res)=>{
+  const orderId = Number(req.params.id);
+  const index = orders.findIndex(order => order.id === orderId);
+  if(index === -1){
+    return res.status(404).json({ error: `No order with id ${orderId}` });
+  }
+  orders.splice(index, 1);
+  res.status(204).send();
+});
 
 // Task 7 — any other /api address → 404 { error: "No route GET /api/pizza" }.  Keep it LAST.
 //   Hint: app.use("/api", (req, res) => { … })   req.method   req.originalUrl
 // TODO Task 7
+app.use("/api", (req, res) => {
+  res.status(404).json({ error: `No route ${req.method} ${req.originalUrl}` });
+}); 
